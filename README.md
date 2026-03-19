@@ -8,5 +8,5 @@ By: Jean Gallier and Jocelyn Quaintance, Department of Computer and Information 
 Link: https://www.cis.upenn.edu/~cis5150/linalg-I-f.pdf
 
 
-Stanford C224R Deep Reinforcement Learning | Spring 2025 | Lecture 1: Class Intro
+3. Stanford C224R Deep Reinforcement Learning | Spring 2025 | Lecture 1: Class Intro
 Link: https://www.youtube.com/watch?v=EvHRQhMX7_w&list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL
