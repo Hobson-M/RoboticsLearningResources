@@ -1,3 +1,8 @@
 1. Open Source Robotics
 Link: https://robotics.growbotics.ai/
 A curated collection of high-quality open source robotics projects, tools, and software to propel the robotics community forward.
+
+
+2. Linear Algebra for Computer Vision, Robotics, and Machine Learning
+By: Jean Gallier and Jocelyn Quaintance, Department of Computer and Information Science,University of Pennsylvania, Philadelphia, PA 19104, USA, e-mail: jean@cis.upenn.edu
+Link: https://www.cis.upenn.edu/~cis5150/linalg-I-f.pdf
