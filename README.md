@@ -6,3 +6,7 @@ A curated collection of high-quality open source robotics projects, tools, and s
 2. Linear Algebra for Computer Vision, Robotics, and Machine Learning
 By: Jean Gallier and Jocelyn Quaintance, Department of Computer and Information Science,University of Pennsylvania, Philadelphia, PA 19104, USA, e-mail: jean@cis.upenn.edu
 Link: https://www.cis.upenn.edu/~cis5150/linalg-I-f.pdf
+
+
+Stanford C224R Deep Reinforcement Learning | Spring 2025 | Lecture 1: Class Intro
+Link: https://www.youtube.com/watch?v=EvHRQhMX7_w&list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL
